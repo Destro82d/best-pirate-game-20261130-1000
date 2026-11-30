@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltwind Crowns — a pirate game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d3a4d; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Saltwind Crowns: sail the Stormpetrel across the Saltwind Archipelago, trade cargo between five ports, and fight five pirate captains with port and starboard broadsides"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./config.js"></script>
+<script src="./world.js"></script>
+<script src="./ship.js"></script>
+<script src="./enemy.js"></script>
+<script src="./cannons.js"></script>
+<script src="./cargo.js"></script>
+<script src="./render.js"></script>
+<script src="./input.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
